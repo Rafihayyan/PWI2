@@ -21,6 +21,9 @@
                     <a class="nav-link" href="/product">Produk Kami</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="/category">Kategori Produk</a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link" href="/latihan">Latihan</a>
                 </li>
             </ul>
