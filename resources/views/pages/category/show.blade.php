@@ -1,7 +1,7 @@
 @extends('layouts.master')
 
 @section('content')
-<h1>Daftar Kategori Produk</h1>
+<h1>Daftar Kategori</h1>
 <hr>
 
 @if (session('message'))
@@ -10,7 +10,7 @@
 
 <div class="card">
     <div class="card-header">
-        Kategori Produk
+        Kategori Kami
     </div>
     <div class="card-body">
         <table class="table table-striped table-bordered align-middle">

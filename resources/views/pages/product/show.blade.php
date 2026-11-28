@@ -65,7 +65,7 @@
     <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title" id="modalLabel{{$item->id_product}}">Konfirmasi Hapus</h5>
+                <h5 class="modal-title text-danger fw-bold" id="modalLabel{{$item->id_product}}">KONFIRMASI ULANG !!!</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
